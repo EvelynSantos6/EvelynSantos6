@@ -1,105 +1,102 @@
-## <div align="center"> 👋 Hi! I'm `@EvelynSantos`, welcome to my `Github profile` (●'◡'●).</div>
+<div align="center">
 
-<img width="100%" src="https://i.postimg.cc/VvgZHb59/e3d0a8bae30ced132dccc3acc6697c91.gif" alt="Imagem Página Home"/>
+![Olá, eu sou a Evelyn Santos](assets/header.svg)
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=200&size=32&pause=2000&color=c77dff&width=1300&height=100&separator=%3C&lines=%F0%9F%91%BE+System.out.println(%22Hello+World%22);" alt="Typing SVG" />
-  </a>
-  
-  <div>   
-    
-- 🎓 Estudando **Análise e Desenvolvimento de Sistenas** na Anhembi Morumbi, 4° Semestre.
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-9b5de5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evelyn-santos-devti/)
+[![Gmail](https://img.shields.io/badge/GMAIL-ff4fa3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:evelyn.santos20032@gmail.com)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-ff9ed8?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/evelyn.sts__)
+[![GitHub](https://img.shields.io/badge/GITHUB-2a0f45?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EvelynSantos6?tab=repositories)
 
-- 🎓Formada pelo bootcamp de Desenvolvedora Java Full Stack da ONG **Generation Brasil**.
-  
-- 🎓 Formada em inglês nível intermediário B2 pela ONG Soul Bilingue. 
-  
-- 🎮 Apaixonada em games, amo criar e aprender a cada dia.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF9ED8&center=true&vCenter=true&width=620&lines=%3E_+Ol%C3%A1%2C+mundo!+%E2%99%A5;Dev+Java+Full+Stack+em+forma%C3%A7%C3%A3o;Apaixonada+por+games+e+por+criar+coisas;Aprendendo+um+pouquinho+a+cada+dia)](https://github.com/EvelynSantos6)
 
-- 📍 Natural de Itaquaquecetuba - São Paulo.
-
-- ✨ **Pronome:** Ela/Dela
 </div>
 
 <br>
 
- ## <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=1000&pause=1000&color=FFFFFF&repeat=false&width=435&lines=❤️+Repositórios+Favoritos" 
-       alt="Typing SVG">
-   
-   
-   
-</a>
 <div align="center">
 
+![01 / Sobre mim](assets/titles/about.svg)
 
-<a href="https://github.com/EvelynSantos6/superja_react">
-<picture>
-  <img
-    width="300"
-    src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=EvelynSantos6&repo=superja_react&theme=react&bg_color=cc99ff&title_color=2a0055&border_color=8000ff&icon_color=6f00ff&show_icons=true&text_color=2a0055&t=1"
-    alt="Super Já React"/>
-</picture>
-</a>
-
-<a href="https://github.com/EvelynSantos6/projeto-BlogPessoal">
-  <picture>
-    <img width="30%"
-      src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=EvelynSantos6&repo=projeto-BlogPessoal&theme=react&bg_color=3d0075&title_color=e0b3ff&border_color=cc99ff&icon_color=ab40ff&show_icons=true&text_color=e0b3ff&t=1"
-      alt="Blog Pessoal Backend" />
-  </picture>
-</a>
-
-<p align="center"><br>
-  <!-- Link para todos os seus repositórios -->
-  <a href="https://github.com/EvelynSantos6?tab=repositories">
-    <picture>
-      <img width="32.5%" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-c77dff?style=for-the-badge&logoColor=fff&logo=repo" alt="Todos os Repositórios" title="Todos os Repositórios" />
-    </picture>
-  </a>
-</p>
+![Ficha da personagem](assets/about-card.svg)
 
 </div>
 
-## 🛠️ Habilidades com: 
+<br>
 
- <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" alt="Java" width="50" height="50" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/>  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="springframework" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" width="40px" height="40"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="Javascript"  width="40px" height="40"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="React" width="40px" height="40"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="40px" height="40"/> 
-  <img src="https://i.postimg.cc/85kJJGYt/discord-icon-png-28.png" alt="Discord" width="40px" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="50" height="50" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="40px" height="40"/>                           
-</p>
-
-
-##
-
-##  📊 Status:  
 <div align="center">
-<!--<img
-  width="400"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvelynSantos6&layout=compact&bg_color=1e1f22&text_color=d6a8ff&title_color=d6a8ff&border_color=b57aff"
-  alt="Linguagens Mais Usadas" /> (organizando este código) -->
-  
-<a href="https://awesome-github-stats.azurewebsites.net/user-stats/EvelynSantos6?cardType=github&theme=tokyonight">
-  <img width="49%" 
-       alt="EvelynSantos6's GitHub Stats" 
-       src="https://awesome-github-stats.azurewebsites.net/user-stats/EvelynSantos6?cardType=github&theme=tokyonight&bg=3d0075&text=e0b3ff&title=e0b3ff&ring=cc99ff&border=cc99ff" />
-</a>
+
+![02 / Habilidades](assets/titles/skills.svg)
+
+[![Skills](https://skillicons.dev/icons?i=java,spring,mysql,mongodb,html,css,js,react,git,github,aws,vscode&theme=dark&perline=12)](https://skillicons.dev)
+
 </div>
 
+<br>
 
-## 📲 Conecte-se comigo!
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-%230077B5?style=for-the-badge)](https://www.linkedin.com/in/evelyn-santos-devti/)
-[![Gmail](https://img.shields.io/badge/Gmail-%23ea4335?style=for-the-badge)](https://mail.google.com/mail/?view=cm&to=evelyn.santos20032@gmail.com) 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-%23E1306C?style=for-the-badge)](https://www.instagram.com/evelyn.sts__)
+<div align="center">
 
+![03 / Projetos](assets/titles/projects.svg)
 
+| ♥ Projeto | Sobre |
+| :-- | :-- |
+| **[Super Já React](https://github.com/EvelynSantos6/superja_react)** | Projeto front-end desenvolvido com React. |
+| **[Blog Pessoal (Backend)](https://github.com/EvelynSantos6/projeto-BlogPessoal)** | API de blog pessoal desenvolvida com Java e Spring. |
 
- 
- 
+[![Ver todos os repositórios](https://img.shields.io/badge/VER_TODOS_OS_REPOSITÓRIOS-ff4fa3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EvelynSantos6?tab=repositories)
+
+</div>
+
+<br>
+
+<div align="center">
+
+![04 / Formação](assets/titles/learning.svg)
+
+</div>
+
+✦ **Análise e Desenvolvimento de Sistemas** · Anhembi Morumbi · cursando o 4º semestre
+
+✦ **Desenvolvedora Java Full Stack** · Bootcamp da ONG Generation Brasil · concluído
+
+✦ **Inglês intermediário (B2)** · ONG Soul Bilíngue · concluído
+
+<br>
+
+<div align="center">
+
+![05 / Estatísticas](assets/titles/stats.svg)
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=EvelynSantos6&show_icons=true&hide_border=false&bg_color=14071f&border_color=ff4fa3&title_color=ff9ed8&text_color=e6c8ff&icon_color=ff4fa3&ring_color=ff4fa3" alt="Estatísticas do GitHub" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvelynSantos6&layout=compact&bg_color=14071f&border_color=ff4fa3&title_color=ff9ed8&text_color=e6c8ff" alt="Linguagens mais usadas" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+![06 / Cobrinha](assets/titles/snake.svg)
+
+Cada contribuição, um docinho a menos 🍬
+
+<img src="https://raw.githubusercontent.com/EvelynSantos6/EvelynSantos6/output/snake.svg" alt="Cobrinha comendo as contribuições do GitHub" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+![07 / Contato](assets/titles/contact.svg)
+
+*Vamos conversar sobre código, games ou carreira em tecnologia?*
+
+[LinkedIn](https://www.linkedin.com/in/evelyn-santos-devti/) · [E-mail](mailto:evelyn.santos20032@gmail.com) · [Instagram](https://www.instagram.com/evelyn.sts__)
+
+![](assets/divider.svg)
+
+![Fim de jogo? Nunca.](assets/footer.svg)
+
+<sub>Inspirado na estética da Kuromi ♥ · Ícones: [Skill Icons](https://skillicons.dev/) · Badges: [Shields.io](https://shields.io/) · Stats: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) · Cobrinha: [Platane/snk](https://github.com/Platane/snk)</sub>
+
+</div>
