@@ -13,13 +13,13 @@
 
 <br>
 
-## [01 / Sobre](title-about.svg)
+![01 / Sobre](title-about.svg)
 
-[![Diário de bordo. Classe: desenvolvedora Java Full Stack em formação. Rota: Análise e Desenvolvimento de Sistemas na Anhembi Morumbi, 4º semestre. Treinamento: bootcamp Java Full Stack da ONG Generation Brasil. Idiomas: português nativo e inglês intermediário B2 pela ONG Soul Bilíngue. Base: Itaquaquecetuba, São Paulo. Pronomes: ela/dela. Combustível: games, criar coisas novas e aprender a cada dia.](about-card.svg)](about-card.svg)
+[![Diário de bordo. Classe: desenvolvedora Java Full Stack em formação. Rota: Análise e Desenvolvimento de Sistemas na Anhembi Morumbi, 5º semestre. Treinamento: bootcamp Java Full Stack da ONG Generation Brasil. Idiomas: português nativo e inglês intermediário B1 pela ONG Soul Bilíngue. Base: Itaquaquecetuba, São Paulo. Pronomes: ela/dela. Combustível: games, criar coisas novas e aprender a cada dia.](about-card.svg)](about-card.svg)
 
 <br>
 
-## [02 / Constelações](title-skills.svg)
+![02 / Constelações](title-skills.svg)
 
 <div align="center">
 
@@ -43,7 +43,7 @@
 
 <br>
 
-## [03 / Missões](title-projects.svg)
+![03 / Missões](title-projects.svg)
 
 <div align="center">
 
@@ -58,7 +58,7 @@
 
 <br>
 
-## [04 / Formação](title-learning.svg)
+![04 / Formação](title-learning.svg)
 
 <div align="center">
 
@@ -82,18 +82,17 @@ Escola da Nuvem · concluído
 
 <br>
 
-## [05 / Telemetria](title-stats.svg)
+![05 / Telemetria](title-stats.svg)
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=EvelynSantos6&show_icons=true&bg_color=05061a&border_color=8b6cff&title_color=5ee7ff&text_color=e4e7ff&icon_color=ffd479&ring_color=5ee7ff" alt="Estatísticas do GitHub" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvelynSantos6&layout=compact&bg_color=05061a&border_color=8b6cff&title_color=5ee7ff&text_color=e4e7ff" alt="Linguagens mais usadas" />
+<img src="https://raw.githubusercontent.com/EvelynSantos6/EvelynSantos6/output/hud.svg" alt="Painel de telemetria: contribuições, repositórios, estrelas, seguidores e linguagens mais usadas no GitHub" />
 
 </div>
 
 <br>
 
-## [06 / Órbita](title-snake.svg)
+![06 / Órbita](title-snake.svg)
 
 <div align="center">
 
@@ -105,7 +104,7 @@ Cada contribuição, uma estrela coletada. Meu histórico em órbita.
 
 <br>
 
-## [07 / Contato](title-contact.svg)
+![07 / Contato](title-contact.svg)
 
 <div align="center">
 
@@ -123,4 +122,4 @@ Cada contribuição, uma estrela coletada. Meu histórico em órbita.
 
 **Créditos**
 
-Banners, títulos e ficha criados para este perfil. Fontes das artes (SIL Open Font License): JetBrains Mono, Big Shoulders e Crimson Pro. Ícones: [Skill Icons](https://skillicons.dev/). Badges: [Shields.io](https://shields.io/). Estatísticas: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats). Animação de contribuições: [Platane/snk](https://github.com/Platane/snk).
+Banners, títulos e ficha criados para este perfil. Fontes das artes (SIL Open Font License): JetBrains Mono, Big Shoulders e Crimson Pro. Ícones: [Skill Icons](https://skillicons.dev/). Badges: [Shields.io](https://shields.io/). Telemetria gerada via API do GitHub. Animação de contribuições: [Platane/snk](https://github.com/Platane/snk).
