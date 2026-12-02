@@ -1,6 +1,6 @@
 <div align="center">
 
-![Olá, eu sou a Evelyn Santos](assets/header.svg)
+![Olá, eu sou a Evelyn Santos](header.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-9b5de5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evelyn-santos-devti/)
 [![Gmail](https://img.shields.io/badge/GMAIL-ff4fa3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:evelyn.santos20032@gmail.com)
@@ -15,9 +15,9 @@
 
 <div align="center">
 
-![01 / Sobre mim](assets/titles/about.svg)
+![01 / Sobre mim](title-about.svg)
 
-![Ficha da personagem](assets/about-card.svg)
+![Ficha da personagem](about-card.svg)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 <div align="center">
 
-![02 / Habilidades](assets/titles/skills.svg)
+![02 / Habilidades](title-skills.svg)
 
 [![Skills](https://skillicons.dev/icons?i=java,spring,mysql,mongodb,html,css,js,react,git,github,aws,vscode&theme=dark&perline=12)](https://skillicons.dev)
 
@@ -35,7 +35,7 @@
 
 <div align="center">
 
-![03 / Projetos](assets/titles/projects.svg)
+![03 / Projetos](title-projects.svg)
 
 | ♥ Projeto | Sobre |
 | :-- | :-- |
@@ -50,7 +50,7 @@
 
 <div align="center">
 
-![04 / Formação](assets/titles/learning.svg)
+![04 / Formação](title-learning.svg)
 
 </div>
 
@@ -64,7 +64,7 @@
 
 <div align="center">
 
-![05 / Estatísticas](assets/titles/stats.svg)
+![05 / Estatísticas](title-stats.svg)
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=EvelynSantos6&show_icons=true&hide_border=false&bg_color=14071f&border_color=ff4fa3&title_color=ff9ed8&text_color=e6c8ff&icon_color=ff4fa3&ring_color=ff4fa3" alt="Estatísticas do GitHub" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EvelynSantos6&layout=compact&bg_color=14071f&border_color=ff4fa3&title_color=ff9ed8&text_color=e6c8ff" alt="Linguagens mais usadas" />
@@ -75,7 +75,7 @@
 
 <div align="center">
 
-![06 / Cobrinha](assets/titles/snake.svg)
+![06 / Cobrinha](title-snake.svg)
 
 Cada contribuição, um docinho a menos 🍬
 
@@ -87,15 +87,15 @@ Cada contribuição, um docinho a menos 🍬
 
 <div align="center">
 
-![07 / Contato](assets/titles/contact.svg)
+![07 / Contato](title-contact.svg)
 
 *Vamos conversar sobre código, games ou carreira em tecnologia?*
 
 [LinkedIn](https://www.linkedin.com/in/evelyn-santos-devti/) · [E-mail](mailto:evelyn.santos20032@gmail.com) · [Instagram](https://www.instagram.com/evelyn.sts__)
 
-![](assets/divider.svg)
+![](divider.svg)
 
-![Fim de jogo? Nunca.](assets/footer.svg)
+![Fim de jogo? Nunca.](footer.svg)
 
 <sub>Inspirado na estética da Kuromi ♥ · Ícones: [Skill Icons](https://skillicons.dev/) · Badges: [Shields.io](https://shields.io/) · Stats: [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) · Cobrinha: [Platane/snk](https://github.com/Platane/snk)</sub>
 
