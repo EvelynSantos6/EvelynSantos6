@@ -67,13 +67,16 @@
 </div>
 
 ◆ **Análise e Desenvolvimento de Sistemas**  
-Anhembi Morumbi · em andamento, 4º semestre
+Anhembi Morumbi · em andamento, 5º semestre
 
 ◆ **Desenvolvedora Java Full Stack**  
 Bootcamp da ONG Generation Brasil · concluído
 
-◆ **Inglês intermediário (B2)**  
+◆ **Inglês intermediário (B1)**  
 ONG Soul Bilíngue · concluído
+
+◆ **Computação em Nuvem (AWS)**  
+Escola da Nuvem · concluído
 
 **Idiomas:** português nativo · inglês intermediário
 
